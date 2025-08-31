@@ -5,12 +5,15 @@ body {
   margin: 0;
   padding: 0;
   font-family: Arial, sans-serif;
+  background-color: white;
 }
 
 .page-container {
   display: flex;
   flex-direction: column;
   min-height: 100vh;
+  margin: 0 5vw;
+  background-color: white;
 }
 
 .image-section {
@@ -156,6 +159,54 @@ body {
   outline: none;
 }
 
+/* Validation states */
+.form-row input:valid {
+  border-color: #28a745;
+  background-color: #f8fff9;
+}
+
+.form-row input:invalid {
+  border-color: #dc3545;
+  background-color: #fff8f8;
+}
+
+.form-row input:invalid:focus {
+  border-color: #dc3545;
+  box-shadow: 0 0 0 2px rgba(220, 53, 69, 0.25);
+}
+
+.form-row input:valid:focus {
+  border-color: #28a745;
+  box-shadow: 0 0 0 2px rgba(40, 167, 69, 0.25);
+}
+
+/* Error messages */
+.error-message {
+  display: block;
+  color: #dc3545;
+  font-size: 12px;
+  margin-top: 4px;
+  min-height: 16px;
+  font-weight: 500;
+}
+
+/* Placeholder styling */
+.form-row input::placeholder {
+  color: #999;
+  font-style: italic;
+}
+
+/* Hide validation styling until user has interacted */
+.form-row input:not(:focus):not(:placeholder-shown):valid {
+  border-color: #28a745;
+  background-color: #f8fff9;
+}
+
+.form-row input:not(:focus):not(:placeholder-shown):invalid {
+  border-color: #dc3545;
+  background-color: #fff8f8;
+}
+
 .form-row button {
   font-size: 16px;
   font-weight: bold;
@@ -183,7 +234,7 @@ body {
   
   .image-section {
     flex: 1;
-    max-width: 50%;
+    max-width: 33.33%;
   }
   
   .plant-image {
@@ -192,8 +243,8 @@ body {
   }
   
   .form-section {
-    flex: 1;
-    max-width: 50%;
+    flex: 2;
+    max-width: 66.67%;
   }
   
   .cta-text {
