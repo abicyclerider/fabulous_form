@@ -1,22 +1,138 @@
 /* Form styling based on internetingishard.com tutorial */
 
-.user-form {
-  max-width: 540px;
-  margin: 40px auto;
+/* Page layout */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+}
+
+.page-container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.image-section {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #f5f5f5;
+  padding: 0;
+  min-height: 100vh;
+}
+
+.plant-image {
+  width: 100%;
+  height: 100%;
+  min-height: 100vh;
+  object-fit: cover;
+  border-radius: 0;
+}
+
+.form-section {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 0;
+  background-color: #f9f9f9;
+}
+
+/* CTA Segment */
+.cta-segment {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
   padding: 40px;
+  background-color: #f9f9f9;
+}
+
+.cta-text {
+  font-size: 18px;
+  font-weight: bold;
+  line-height: 1.4;
+  margin: 0 0 20px 0;
+  color: #333;
+}
+
+.cta-text:last-child {
+  margin-bottom: 0;
+}
+
+/* Form Segment */
+.form-segment {
+  flex: 1;
+  padding: 40px;
+  background-color: #ffffff;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.form-title {
+  font-size: 28px;
+  font-weight: 600;
+  margin: 0 0 30px 0;
+  color: #333;
+}
+
+.form-columns {
+  display: flex;
+  gap: 30px;
+}
+
+.form-column {
+  flex: 1;
+}
+
+/* Submit Segment */
+.submit-segment {
+  flex: 1;
+  display: flex;
+  align-items: flex-start;
+  padding: 40px;
+  background-color: #f9f9f9;
+}
+
+.create-account-btn {
+  font-size: 18px;
+  font-weight: bold;
+  color: #FFFFFF;
+  background-color: #596D48;
+  border: none;
+  border-radius: 8px;
+  padding: 15px 50px;
+  cursor: pointer;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.create-account-btn:hover {
+  background-color: #6B7F5A;
+}
+
+.create-account-btn:active {
+  background-color: #4A5A3D;
+}
+
+.user-form {
+  width: 100%;
+  margin: 0;
+  padding: 0;
 }
 
 .form-row {
-  margin-bottom: 40px;
+  margin-bottom: 20px;
   display: flex;
-  justify-content: flex-start;
   flex-direction: column;
-  flex-wrap: wrap;
 }
 
 .form-row label {
-  margin-bottom: 15px;
-  font-weight: bold;
+  margin-bottom: 8px;
+  font-size: 12px;
+  font-weight: 600;
+  color: #333;
+  letter-spacing: 1px;
 }
 
 .form-row input[type='text'],
@@ -61,27 +177,26 @@
 
 /* Desktop layout */
 @media only screen and (min-width: 700px) {
-  .form-row {
+  .page-container {
     flex-direction: row;
-    align-items: flex-start;
-    margin-bottom: 20px;
   }
   
-  .form-row label {
-    text-align: right;
-    width: 120px;
-    margin-top: 7px;
-    padding-right: 20px;
+  .image-section {
+    flex: 1;
+    max-width: 50%;
   }
   
-  .form-row input[type='text'],
-  .form-row input[type='email'],
-  .form-row input[type='tel'],
-  .form-row input[type='password'] {
-    width: 250px;
+  .plant-image {
+    height: 100vh;
+    min-height: 100vh;
   }
   
-  .form-row button {
-    margin-left: 140px;
+  .form-section {
+    flex: 1;
+    max-width: 50%;
+  }
+  
+  .cta-text {
+    font-size: 20px;
   }
 }

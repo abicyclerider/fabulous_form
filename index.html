@@ -7,41 +7,62 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <form action="" method="get" class="user-form">
-        <div class="form-row">
-            <label for="first-name">First Name</label>
-            <input id="first-name" name="first-name" type="text" required/>
+    <div class="page-container">
+        <div class="image-section">
+            <img src="halie-west-25xggax4bSA-unsplash.jpg" alt="Green leaf plant" class="plant-image">
         </div>
+        <div class="form-section">
+            <div class="cta-segment">
+                <p class="cta-text">This is not a real online service! You know you need something like this in your life to help you realize your deepest dreams. Sign up <em>now</em> to get started.</p>
+                <p class="cta-text">You <em>know</em> you want to.</p>
+            </div>
+            
+            <div class="form-segment">
+                <h2 class="form-title">Let's do this!</h2>
+                <form action="" method="get" class="user-form" id="user-form">
+                    <div class="form-columns">
+                        <div class="form-column">
+                            <div class="form-row">
+                                <label for="first-name">FIRST NAME</label>
+                                <input id="first-name" name="first-name" type="text" required/>
+                            </div>
 
-        <div class="form-row">
-            <label for="last-name">Last Name</label>
-            <input id="last-name" name="last-name" type="text" required/>
-        </div>
+                            <div class="form-row">
+                                <label for="email">EMAIL</label>
+                                <input id="email" name="email" type="email" required/>
+                            </div>
 
-        <div class="form-row">
-            <label for="email">Email</label>
-            <input id="email" name="email" type="email" placeholder="user@example.com" required/>
-        </div>
+                            <div class="form-row">
+                                <label for="password">PASSWORD</label>
+                                <input id="password" name="password" type="password" required/>
+                            </div>
+                        </div>
+                        
+                        <div class="form-column">
+                            <div class="form-row">
+                                <label for="last-name">LAST NAME</label>
+                                <input id="last-name" name="last-name" type="text" required/>
+                            </div>
 
-        <div class="form-row">
-            <label for="phone">Phone Number</label>
-            <input id="phone" name="phone" type="tel" placeholder="(555) 123-4567"/>
-        </div>
+                            <div class="form-row">
+                                <label for="phone">PHONE NUMBER</label>
+                                <input id="phone" name="phone" type="tel"/>
+                            </div>
 
-        <div class="form-row">
-            <label for="password">Password</label>
-            <input id="password" name="password" type="password" required/>
+                            <div class="form-row">
+                                <label for="confirm-password">CONFIRM PASSWORD</label>
+                                <input id="confirm-password" name="confirm-password" type="password" required/>
+                            </div>
+                        </div>
+                    </div>
+                </form>
+            </div>
+            
+            <div class="submit-segment">
+                <button type="submit" form="user-form" class="create-account-btn">Create Account</button>
+            </div>
         </div>
-
-        <div class="form-row">
-            <label for="confirm-password">Confirm Password</label>
-            <input id="confirm-password" name="confirm-password" type="password" required/>
-        </div>
-
-        <div class="form-row">
-            <button type="submit">Submit</button>
-        </div>
-    </form>
+    </div>
     <script src="script.js"></script>
 </body>
 </html>
